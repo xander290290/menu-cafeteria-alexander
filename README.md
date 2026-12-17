@@ -22,3 +22,21 @@ y docentes del mismo centro
 ## Publicación
 
 El menú semanal se publicara mediante Github Pages para la consulta del alumnado
+
+## Estructura del proyecto
+
+```
+menu-cafeteria-ayala-alexander
+|
+|_css/
+|  |_estilos.css
+|
+|_img/
+|  |_bocadillo.svg
+|  |_fruta.svg
+|  |_logo-cafeteria.svg
+|
+|_CHANGELOG.md
+|_index.html
+|_README.md
+```
